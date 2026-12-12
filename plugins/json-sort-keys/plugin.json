@@ -1,0 +1,9 @@
+{
+  "name": "JSON Sort Keys",
+  "kind": "prediff",
+  "version": "0.1.0",
+  "description": "Recursively sorts JSON object keys and formats indentation before comparison.",
+  "extensions": [".json"],
+  "command": "python",
+  "args": ["prediff_json.py", "{file}"]
+}

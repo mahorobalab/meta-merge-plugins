@@ -1,0 +1,31 @@
+{
+  "$schema": "./registry.schema.json",
+  "version": 1,
+  "repository": "https://github.com/mahorobalab/meta-merge-plugins",
+  "plugins": [
+    {
+      "id": "official/log-normalizer",
+      "name": "Log Normalizer (Timestamp & UUID Mask)",
+      "kind": "prediff",
+      "description": "Masks ISO-8601 timestamps and UUIDs before comparing log files.",
+      "version": "0.1.0",
+      "author": "mahorobalab",
+      "extensions": [".log", ".txt"],
+      "path": "plugins/log-normalizer",
+      "runtime": "cli",
+      "verified": true
+    },
+    {
+      "id": "official/json-sort-keys",
+      "name": "JSON Sort Keys & Prettify",
+      "kind": "prediff",
+      "description": "Recursively sorts JSON object keys and formats indentation before comparison.",
+      "version": "0.1.0",
+      "author": "mahorobalab",
+      "extensions": [".json"],
+      "path": "plugins/json-sort-keys",
+      "runtime": "cli",
+      "verified": true
+    }
+  ]
+}

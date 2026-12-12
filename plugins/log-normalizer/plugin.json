@@ -1,0 +1,9 @@
+{
+  "name": "Log Normalizer",
+  "kind": "prediff",
+  "version": "0.1.0",
+  "description": "Masks ISO-8601 timestamps and UUIDs before comparing log files.",
+  "extensions": [".log", ".txt"],
+  "command": "python",
+  "args": ["prediff_log.py", "{file}"]
+}
